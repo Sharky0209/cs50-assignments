@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Abstract network of connected nodes">
+  <rect width="420" height="300" fill="#f0e9dc"/>
+  <circle cx="84" cy="78" r="38" fill="#b4522d" opacity="0.9"/>
+  <circle cx="318" cy="90" r="52" fill="#18212b" opacity="0.9"/>
+  <circle cx="222" cy="218" r="64" fill="#51606f" opacity="0.85"/>
+  <line x1="110" y1="100" x2="273" y2="112" stroke="#18212b" stroke-width="3" opacity="0.5"/>
+  <line x1="104" y1="108" x2="192" y2="190" stroke="#b4522d" stroke-width="3" opacity="0.6"/>
+  <line x1="288" y1="130" x2="244" y2="180" stroke="#f7f4ed" stroke-width="3" opacity="0.8"/>
+  <circle cx="84" cy="78" r="10" fill="#f7f4ed"/>
+  <circle cx="318" cy="90" r="13" fill="#f7f4ed"/>
+  <circle cx="222" cy="218" r="16" fill="#f7f4ed"/>
+  <text x="210" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#18212b">connections &amp; reasoning</text>
+</svg>
